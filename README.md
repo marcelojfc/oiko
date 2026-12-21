@@ -1,6 +1,6 @@
 # Oiko v0.6.3 — Una Oiko, due modalità
 
-**[Prova Oiko gratuita](https://manzo8b.github.io/oiko/)** · [Documentazione](https://github.com/manzo8b/oiko) · [Segnala un problema](https://github.com/manzo8b/oiko/issues)
+**[Prova Oiko gratuita](https://marcelojfc.github.io/oiko/)** · [Documentazione](https://github.com/marcelojfc/oiko) · [Segnala un problema](https://github.com/marcelojfc/oiko/issues)
 
 La versione gratuita è un gestore delle spese domestiche **senza account**, con dati salvati nel browser. La versione Family è distinta, privata e in beta: non viene offerta come servizio pubblico e non condivide automaticamente i dati dell'app gratuita.
 
@@ -45,7 +45,7 @@ I dati risiedono nella memoria locale del browser (IndexedDB). Prima di cancella
 
 ## Pubblicazione GitHub Pages
 
-Caricare i file nella radice del repository, branch `main`, con Pages su `main / (root)`. La versione pubblica è https://manzo8b.github.io/oiko/. Non occorre reinstallare l'icona Home e non bisogna cancellare la cache o i dati per aggiornare. Per verificare colori e grafici aprire Oiko dall'icona originale, mantenendo la stessa origine.
+Caricare i file nella radice del repository, branch `main`, con Pages su `main / (root)`. La versione pubblica è https://marcelojfc.github.io/oiko/. Non occorre reinstallare l'icona Home e non bisogna cancellare la cache o i dati per aggiornare. Per verificare colori e grafici aprire Oiko dall'icona originale, mantenendo la stessa origine.
 
 ## Due vie commerciali — direzione approvata
 
