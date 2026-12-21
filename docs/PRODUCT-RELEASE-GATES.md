@@ -13,7 +13,7 @@
 | Payments | Record paid expenses; no financial transactions | Shared recording of payments; no financial transactions |
 | Current state | Usable | Private beta |
 
-Oiko's public prototype entry is **https://manzo8b.github.io/oiko/**. **GitHub Pages must not become the commercial SaaS hosting platform**; see [Commercial ownership and transfer](COMMERCIAL_OWNERSHIP_AND_TRANSFER.md) for restrictions and the proposed production architecture.
+Oiko's public prototype entry is **https://marcelojfc.github.io/oiko/**. **GitHub Pages must not become the commercial SaaS hosting platform**; see [Commercial ownership and transfer](COMMERCIAL_OWNERSHIP_AND_TRANSFER.md) for restrictions and the proposed production architecture.
 Private Family staging currently operates at **https://oiko-family-staging-wanqjz.v2.appdeploy.ai/**. The staging URL is internet-accessible, but account registration is disabled and access is restricted to approved testers. This URL is not yet the public sales destination.
 
 **Do not imply** that opening Oiko Family automatically migrates IndexedDB data, synchronizes Oiko Solo, or upgrades an existing local archive. There is no automatic migration, cloud backup of local data, billing system, or commercial subscription in this release.

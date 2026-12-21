@@ -1,16 +1,16 @@
 # Oiko v0.1.1 · Attivazione GitHub Pages
 
-**Repository:** https://github.com/manzo8b/oiko
+**Repository:** https://github.com/marcelojfc/oiko
 
 La versione v0.1.1 è progettata per la pubblicazione dalla radice del branch `main` con **GitHub Pages**. Il codice pubblico non deve contenere spese personali né backup. Questo file documenta la procedura e non garantisce di per sé che Pages sia già attivo.
 
 ## Attivazione iniziale (proprietario del repository)
 
-1. Apri https://github.com/manzo8b/oiko/settings/pages
+1. Apri https://github.com/marcelojfc/oiko/settings/pages
 2. Nella sezione **Build and deployment** seleziona **Deploy from a branch**.
 3. Come branch scegli `main`, cartella `/ (root)` e premi **Save**.
 4. Controlla l'esito in **Actions** e torna a **Settings → Pages** per il collegamento ufficiale.
-5. Quando Pages è attivo, l'indirizzo previsto è `https://manzo8b.github.io/oiko/`. Consideralo verificato solo dopo un caricamento riuscito.
+5. Quando Pages è attivo, l'indirizzo previsto è `https://marcelojfc.github.io/oiko/`. Consideralo verificato solo dopo un caricamento riuscito.
 
 La presenza di `.nojekyll` permette a Pages di servire direttamente i file statici. Tutti i riferimenti a CSS, JavaScript, logo e categorie sono relativi e compatibili con il percorso `/oiko/`.
 
