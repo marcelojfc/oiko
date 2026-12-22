@@ -558,3 +558,4 @@ input,select,textarea{accent-color:#6945EE}
 @media(max-width:760px){.oiko-insights{padding:17px 15px}.oiko-insights-list{grid-template-columns:minmax(0,1fr)}}
 .oiko-insights .section-kicker{font-size:13px;letter-spacing:1.5px}
 .oiko-insight-action{margin-left:-12px}
+.family-product-status{background:#ffffff1f;border:1px solid #ffffff3d;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5;margin:14px 0}

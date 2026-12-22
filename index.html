@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#241956">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
-  <meta name="description" content="Oiko è la micro-app per tenere sotto controllo le spese di casa, bollette e budget. Gratis e senza account. Con Oiko Family puoi condividere la gestione in due.">
+  <meta name="description" content="Oiko è la micro-app per tenere sotto controllo le spese di casa, bollette e budget. Gratis e senza account. In arrivo Oiko Family, per condividere la gestione in due.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Oiko">
@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon-180.png?v=0.5.1">
   <link rel="icon" href="./assets/logo.svg?v=0.5.1" type="image/svg+xml">
   <title>Oiko · La tua casa è OK</title>
-  <link rel="stylesheet" href="./assets/styles.css?v=0.7.0">
+  <link rel="stylesheet" href="./assets/styles.css?v=0.7.1">
 <link rel="canonical" href="https://marcelojfc.github.io/oiko/"></head>
 <body><aside role="note" style="padding:12px 24px;background:#eef6ff;color:#172a42;border-bottom:1px solid #b7cce3;font:14px/1.6 system-ui,sans-serif">Questa è la nuova versione su marcelojfc. Se usavi il vecchio indirizzo, i dati salvati nel browser restano nella <a style="color:#174b94" href="https://manzo8b.github.io/oiko/">versione precedente</a>. Usa Esporta / Importa dove previsto, prima di continuare qui.</aside>
   <div class="app-shell" id="app">
@@ -21,7 +21,7 @@
       <a href="#oggi" class="brand" aria-label="Oiko, vai alla panoramica"><img class="brand-logo" src="./assets/logo.svg?v=0.5.1" alt="" width="42" height="42"><span>Oiko</span></a>
       <p class="side-caption">LA TUA CASA È OK</p>
       <nav id="side-nav" aria-label="Sezioni"></nav>
-      <a class="sidebar-family-link" href="#family"><span aria-hidden="true">↗</span><span>Oiko Family <small>Gestione in due</small></span></a>
+      <a class="sidebar-family-link" href="#family"><span aria-hidden="true">→</span><span>Oiko Family <small>In arrivo</small></span></a>
       <div class="sidebar-footer">
         <section class="oiko-trust-card" aria-label="La privacy di Oiko">
           <div class="oiko-trust-header">
@@ -57,7 +57,7 @@
       </div>
     </aside>
     <div class="right-panel">
-      <header class="topbar"><a href="#oggi" class="top-brand" aria-label="Oiko, vai alla panoramica"><img src="./assets/logo.svg?v=0.5.1" alt="" width="34" height="34"><strong>Oiko</strong></a><div class="topbar-actions"><a href="#family" class="topbar-family-link">Oiko Family ↗</a><span class="privacy-pill"><span aria-hidden="true">●</span> Dati locali</span><button class="button primary small" id="top-add" type="button">+ Aggiungi spesa</button></div></header>
+      <header class="topbar"><a href="#oggi" class="top-brand" aria-label="Oiko, vai alla panoramica"><img src="./assets/logo.svg?v=0.5.1" alt="" width="34" height="34"><strong>Oiko</strong></a><div class="topbar-actions"><a href="#family" class="topbar-family-link">Oiko Family · in arrivo</a><span class="privacy-pill"><span aria-hidden="true">●</span> Dati locali</span><button class="button primary small" id="top-add" type="button">+ Aggiungi spesa</button></div></header>
       <div class="oiko-contact-strip"><a href="mailto:marcelo2020.it@gmail.com" aria-label="Contatti e servizi: marcelo2020.it@gmail.com"><span>Contatti e servizi</span><strong>marcelo2020.it@gmail.com</strong></a></div>
       <main id="content" tabindex="-1" aria-live="polite"></main>
       <footer class="main-footer"><span>Oiko · La tua casa è OK · I pagamenti avvengono sempre fuori dall'app</span><a href="https://marcelojfc.github.io/manzo-ai/it/" target="_blank" rel="noopener noreferrer" class="oiko-manzo-signature" aria-label="MANZO AI — ecosistema di progetti"><img src="./assets/manzo-ai-mark.svg" alt="" aria-hidden="true" width="32" height="31" loading="lazy"><span>Un progetto dell'ecosistema MANZO AI</span></a></footer>
@@ -67,6 +67,6 @@
   </div>
   <dialog id="modal" class="dialog"><div id="modal-body"></div></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./assets/app.mjs?v=0.7.0"></script>
+  <script type="module" src="./assets/app.mjs?v=0.7.1"></script>
 </body>
 </html>
