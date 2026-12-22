@@ -1,4 +1,4 @@
-# Oiko v0.6.3 — Una Oiko, due modalità
+# Oiko v0.7.0 — Una Oiko, due modalità
 
 **[Prova Oiko gratuita](https://marcelojfc.github.io/oiko/)** · [Documentazione](https://github.com/marcelojfc/oiko) · [Segnala un problema](https://github.com/marcelojfc/oiko/issues)
 
@@ -9,6 +9,10 @@ La versione gratuita è un gestore delle spese domestiche **senza account**, con
 La v0.6.2 introduce una **card privacy nella sidebar Oiko**, con piccolo logo sorridente, badge leggibili e promessa esplicita: «Nessun dato personale viene inviato ai server Oiko». La card riguarda esclusivamente la versione locale gratuita, non Oiko Family che usa il cloud.
 
 La v0.6.3 chiarisce in dashboard il posizionamento: **Oiko è una micro-app pratica per le spese di casa, gratuita e senza account; Oiko Family aggiunge la gestione condivisa fra due adulti**. Family resta una beta privata con accesso autorizzato, non un servizio in vendita.
+
+## v0.7.0 — Il punto di Oiko
+
+La pagina Oggi ora dice **cosa conta adesso**: scadenze scadute o vicine, stima di fine mese rispetto al budget, limiti di categoria a rischio, categorie sopra il solito, spese ricorrenti da trasformare in scadenze e promemoria del backup. I consigli sono calcolati sul dispositivo con regole verificabili (`assets/insights.mjs`): nessun dato lascia il browser.
 
 ## Base v0.6.0 — Dashboard e grafici
 
