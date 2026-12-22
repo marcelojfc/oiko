@@ -537,3 +537,24 @@ input,select,textarea{accent-color:#6945EE}
 .main-footer{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px}
 @media(max-width:760px){.oiko-contact-strip{justify-content:center;padding:9px 12px}.oiko-contact-strip a{justify-content:center;font-size:11px}.main-footer{padding-bottom:78px}}
 @media print{.oiko-contact-strip,.oiko-manzo-signature{display:none!important}}
+
+/* v0.7.0 · Il punto di Oiko: consigli calcolati sul dispositivo */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.oiko-insights{background:var(--surface,#fff);border:1px solid #E3E4F0;border-radius:22px;padding:22px;box-shadow:var(--shadow);margin:18px 0}
+.oiko-insights-head{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 20px;flex-wrap:wrap;margin-bottom:14px}
+.oiko-insights-head h2{margin:0;font-size:22px;line-height:1.15}
+.oiko-insights-head .section-kicker{margin:0 0 6px}
+.oiko-insights-note{margin:0;color:var(--muted);font-size:13px}
+.oiko-insights-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.oiko-insight{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start;padding:14px 15px;border-radius:16px;background:#F5F5FB;border:1px solid #E8E8F3}
+.oiko-insight strong{display:block;font-size:15px;line-height:1.3;color:var(--ink)}
+.oiko-insight p{margin:4px 0 0;font-size:14px;line-height:1.45;color:#4f5d5a}
+.oiko-insight-mark{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:850;font-size:14px;color:#fff;background:#6547CC}
+.oiko-insight.alert{background:#FDF1EF;border-color:#F3D5D0}.oiko-insight.alert .oiko-insight-mark{background:#B13F28}
+.oiko-insight.warn{background:#FFF6EA;border-color:#F6E1C2}.oiko-insight.warn .oiko-insight-mark{background:#B85F06}
+.oiko-insight.good{background:#EEF6F1;border-color:#D5E8DC}.oiko-insight.good .oiko-insight-mark{background:#286A59}
+.oiko-insight-action{grid-column:2;justify-self:start;margin:6px 0 0;padding:8px 12px;min-height:44px;color:#5334AD}
+.oiko-insight-action:focus-visible{outline:3px solid #B13F28;outline-offset:2px}
+@media(max-width:760px){.oiko-insights{padding:17px 15px}.oiko-insights-list{grid-template-columns:minmax(0,1fr)}}
+.oiko-insights .section-kicker{font-size:13px;letter-spacing:1.5px}
+.oiko-insight-action{margin-left:-12px}

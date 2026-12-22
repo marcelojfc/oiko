@@ -1,3 +1,11 @@
+## v0.7.0 — Il punto di Oiko — 22 dicembre 2026
+
+- Nuovo riquadro «Il punto di Oiko» nella pagina Oggi: fino a quattro consigli ordinati per urgenza, ognuno con il pulsante che porta dove serve.
+- Consigli: scadenze scadute e in arrivo entro 7 giorni; stima di fine mese rispetto al budget; limiti di categoria superati o a rischio; categorie più alte della media degli ultimi tre mesi; spese che tornano ogni mese da trasformare in scadenze; promemoria del backup dopo 30 giorni; costo annuo delle spese fisse.
+- Tutto calcolato sul dispositivo (`assets/insights.mjs`, funzioni pure con 10 test): nessuna rete, nessuna IA esterna, nessun nuovo dato raccolto.
+- Il backup JSON registra la data dell'ultima esportazione nelle preferenze (`lastBackupAt`); schema IndexedDB e formato backup v1 invariati, i backup precedenti si ripristinano come prima.
+- I test di prontezza commerciale funzionano anche in cartelle con spazi nel percorso.
+
 ## v0.6.3 — Oiko spiegata in un attimo — 27 ottobre 2026
 
 - Nuova narrazione nella dashboard: spese di casa chiare, praticità immediata, nessun account per Oiko locale.
