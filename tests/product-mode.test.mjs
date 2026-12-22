@@ -21,8 +21,9 @@ test('La sezione Family è raggiungibile su mobile e desktop', () => {
 
 test('La beta Family non importa silenziosamente il registro locale', () => {
   assert.match(app, /non vengono trasferite automaticamente/i);
-  assert.match(app, /beta privata/i);
-  assert.match(app, /target="_blank" rel="noopener noreferrer"/);
+  assert.match(app, /beta privata è sospesa/i);
+  assert.doesNotMatch(app, /appdeploy/i, 'nessun link all\'app di prova sospesa');
+  assert.doesNotMatch(index, /appdeploy/i);
 });
 
 test('La modalità senza account mantiene una politica CSP chiusa', () => {
@@ -46,7 +47,7 @@ test('La sidebar presenta la privacy in una card visiva con la promessa esplicit
   assert.match(index, /Nessun conto collegato/);
   assert.match(index, /Nessun dato personale viene inviato ai server Oiko\./);
   assert.match(css, /\.oiko-trust-card\s*\{/);
-  assert.match(index, /styles\.css\?v=0\.7\.0/);
+  assert.match(index, /styles\.css\?v=0\.7\.1/);
   assert.doesNotMatch(index, /Nessun dato inviato a Oiko\./);
 });
 
@@ -55,8 +56,8 @@ test('La dashboard presenta Oiko come micro-app pratica senza forzare un account
  assert.match(app,/La micro-app pratica per registrare le spese di casa/);
  assert.match(app,/Gratis, senza account/);
  assert.match(app,/Dati sul tuo dispositivo/);
- assert.match(app,/Disponibile ora in beta privata/);
- assert.match(index,/styles\.css\?v=0\.7\.0/);
- assert.match(index,/app\.mjs\?v=0\.7\.0/);
- assert.match(index,/Con Oiko Family puoi condividere la gestione in due/);
+ assert.match(app,/In arrivo: la beta privata è sospesa/);
+ assert.match(index,/styles\.css\?v=0\.7\.1/);
+ assert.match(index,/app\.mjs\?v=0\.7\.1/);
+ assert.match(index,/In arrivo Oiko Family, per condividere la gestione in due/);
 });

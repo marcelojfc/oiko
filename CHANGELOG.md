@@ -1,3 +1,9 @@
+## v0.7.1 — Oiko Family «in arrivo» — 22 dicembre 2026
+
+- Tolti dal sito i link all'app di prova di Oiko Family: il suo progetto Supabase è in pausa e l'accesso non funzionava.
+- Menu, barra in alto e pagina Family dicono «In arrivo» e spiegano che la beta privata è sospesa; il pulsante principale riporta a Oiko.
+- Nessun cambiamento ai dati locali, al backup o alla modalità gratuita.
+
 ## v0.7.0 — Il punto di Oiko — 22 dicembre 2026
 
 - Nuovo riquadro «Il punto di Oiko» nella pagina Oggi: fino a quattro consigli ordinati per urgenza, ognuno con il pulsante che porta dove serve.
